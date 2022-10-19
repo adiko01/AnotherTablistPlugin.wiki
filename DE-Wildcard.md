@@ -1,6 +1,8 @@
 Für den Haeder und Footer der Tablist können verschiedene Platzhalter verwendet werden.
 
 
+***
+
 
 `{players}` - Anzahl Spieler
 
