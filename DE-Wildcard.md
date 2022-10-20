@@ -4,14 +4,18 @@ Für den Haeder und Footer der Tablist können verschiedene Platzhalter verwende
 ***
 
 
-`{players}` - Anzahl Spieler
+`{players}` oder`{PLAYERS}` - Anzahl Spieler
 
-`{date}` - Aktuelles Datum
+`{max-players}` oder `{MAX-PLAYERS}` - Maximale Anzahl der Spieler
 
-`{weekday}` - Aktueller Wochentag
+`{motd}` oder `{MOTD}`  - Zeigt die MOTD 
 
-`{month}` - Aktueller Monat
+`{date}` oder `{DATE}` - Aktuelles Datum
 
-`{time}` - Aktuelle Uhrzeit (HH:MM)
+`{weekday}` oder `{WEEKDAY}` - Aktueller Wochentag
 
-`{time2}` - Aktuelle Uhrzeit (HH:MM:SS)
+`{month}` oder `{MONTH}` - Aktueller Monat
+
+`{time}` oder `{TIME}` - Aktuelle Uhrzeit (HH:MM)
+
+`{time2}` oder `{TIME2}` - Aktuelle Uhrzeit (HH:MM:SS)
