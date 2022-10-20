@@ -10,6 +10,6 @@ Befehl | Alias | Beschreibung | Permission
 
 # EN Commands
 
-Befehl | Alias | Beschreibung | Permission
+Befehl | Alias | Description | Permission
 -------- | -------- | -------- |  -------- 
  `AnotherTablistPlugin` | `atp` | shows the Version of the plugin | AnotherTablistPlugin.about
