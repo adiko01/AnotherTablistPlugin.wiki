@@ -4,7 +4,7 @@ Für den Haeder und Footer der Tablist können verschiedene Platzhalter verwende
 ***
 
 
-`{players}` oder`{PLAYERS}` - Anzahl Spieler
+`{players}` oder`{PLAYERS}` - Anzahl Spieler, die Online sind
 
 `{max-players}` oder `{MAX-PLAYERS}` - Maximale Anzahl der Spieler
 
