@@ -28,18 +28,18 @@ Für den Haeder und Footer der Tablist können verschiedene Platzhalter verwende
 Different placeholders can be used for the haeder and footer of the tablist.
 
 
-`{players}` oder`{PLAYERS}` - Number of online players
+`{players}` or `{PLAYERS}` - Number of online players
 
-`{max-players}` oder `{MAX-PLAYERS}` - Count of maximal possible players
+`{max-players}` or `{MAX-PLAYERS}` - Count of maximal possible players
 
-`{motd}` oder `{MOTD}`  - Shows the MOTD
+`{motd}` or `{MOTD}`  - Shows the MOTD
 
-`{date}` oder `{DATE}` - Current date
+`{date}` or `{DATE}` - Current date
 
-`{weekday}` oder `{WEEKDAY}` - Current day of the week
+`{weekday}` or `{WEEKDAY}` - Current day of the week
 
-`{month}` oder `{MONTH}` - Current month
+`{month}` or `{MONTH}` - Current month
 
-`{time}` oder `{TIME}` - Current time (HH:MM)
+`{time}` or `{TIME}` - Current time (HH:MM)
 
-`{time2}` oder `{TIME2}` - Current time (HH:MM:SS)
+`{time2}` or `{TIME2}` - Current time (HH:MM:SS)
